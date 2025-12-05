@@ -1,0 +1,242 @@
+[
+  {
+    "episode": 0,
+    "reward": -12.700005,
+    "steps": 51,
+    "epsilon": 1.0,
+    "entries": 31,
+    "success": false
+  },
+  {
+    "episode": 1,
+    "reward": -11.100002,
+    "steps": 51,
+    "epsilon": 0.99,
+    "entries": 50,
+    "success": false
+  },
+  {
+    "episode": 2,
+    "reward": -10.3,
+    "steps": 51,
+    "epsilon": 0.98010004,
+    "entries": 65,
+    "success": false
+  },
+  {
+    "episode": 3,
+    "reward": -5.399999,
+    "steps": 29,
+    "epsilon": 0.97029907,
+    "entries": 70,
+    "success": true
+  },
+  {
+    "episode": 4,
+    "reward": -12.700005,
+    "steps": 51,
+    "epsilon": 0.9605961,
+    "entries": 79,
+    "success": false
+  },
+  {
+    "episode": 5,
+    "reward": -9.500004,
+    "steps": 51,
+    "epsilon": 0.95099014,
+    "entries": 80,
+    "success": false
+  },
+  {
+    "episode": 6,
+    "reward": -11.1,
+    "steps": 51,
+    "epsilon": 0.9414802,
+    "entries": 81,
+    "success": false
+  },
+  {
+    "episode": 7,
+    "reward": -9.900002,
+    "steps": 51,
+    "epsilon": 0.9320654,
+    "entries": 84,
+    "success": false
+  },
+  {
+    "episode": 8,
+    "reward": -11.900007,
+    "steps": 51,
+    "epsilon": 0.9227448,
+    "entries": 93,
+    "success": false
+  },
+  {
+    "episode": 9,
+    "reward": -11.500006,
+    "steps": 51,
+    "epsilon": 0.91351736,
+    "entries": 101,
+    "success": false
+  },
+  {
+    "episode": 10,
+    "reward": -11.9000025,
+    "steps": 51,
+    "epsilon": 0.90438217,
+    "entries": 101,
+    "success": false
+  },
+  {
+    "episode": 11,
+    "reward": -9.099998,
+    "steps": 51,
+    "epsilon": 0.89533836,
+    "entries": 101,
+    "success": false
+  },
+  {
+    "episode": 12,
+    "reward": -9.499999,
+    "steps": 51,
+    "epsilon": 0.88638496,
+    "entries": 104,
+    "success": false
+  },
+  {
+    "episode": 13,
+    "reward": -9.499999,
+    "steps": 51,
+    "epsilon": 0.8775211,
+    "entries": 108,
+    "success": false
+  },
+  {
+    "episode": 14,
+    "reward": -9.900002,
+    "steps": 51,
+    "epsilon": 0.8687459,
+    "entries": 109,
+    "success": false
+  },
+  {
+    "episode": 15,
+    "reward": -5.7999983,
+    "steps": 41,
+    "epsilon": 0.8600585,
+    "entries": 113,
+    "success": true
+  },
+  {
+    "episode": 16,
+    "reward": -11.500007,
+    "steps": 51,
+    "epsilon": 0.8514579,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 17,
+    "reward": -10.700003,
+    "steps": 51,
+    "epsilon": 0.8429433,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 18,
+    "reward": -10.300004,
+    "steps": 51,
+    "epsilon": 0.8345139,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 19,
+    "reward": -11.900002,
+    "steps": 51,
+    "epsilon": 0.8261688,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 20,
+    "reward": -10.699999,
+    "steps": 51,
+    "epsilon": 0.8179071,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 21,
+    "reward": -9.500001,
+    "steps": 51,
+    "epsilon": 0.809728,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 22,
+    "reward": -10.299999,
+    "steps": 51,
+    "epsilon": 0.80163074,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 23,
+    "reward": -3.6999984,
+    "steps": 32,
+    "epsilon": 0.79361445,
+    "entries": 113,
+    "success": true
+  },
+  {
+    "episode": 24,
+    "reward": -8.699999,
+    "steps": 51,
+    "epsilon": 0.7856783,
+    "entries": 113,
+    "success": false
+  },
+  {
+    "episode": 25,
+    "reward": -8.299999,
+    "steps": 46,
+    "epsilon": 0.77782154,
+    "entries": 114,
+    "success": true
+  },
+  {
+    "episode": 26,
+    "reward": -6.499997,
+    "steps": 44,
+    "epsilon": 0.7700433,
+    "entries": 114,
+    "success": true
+  },
+  {
+    "episode": 27,
+    "reward": -1.5000002,
+    "steps": 18,
+    "epsilon": 0.7623429,
+    "entries": 115,
+    "success": true
+  },
+  {
+    "episode": 28,
+    "reward": -3.4999986,
+    "steps": 30,
+    "epsilon": 0.75471944,
+    "entries": 115,
+    "success": true
+  },
+  {
+    "episode": 29,
+    "reward": -7.099997,
+    "steps": 51,
+    "epsilon": 0.74717224,
+    "entries": 115,
+    "success": false
+  }
+]
